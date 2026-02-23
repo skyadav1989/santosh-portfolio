@@ -2,91 +2,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Santosh Kumar Yadav | Software Architect</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background: #0f172a;
-            color: #f1f5f9;
-            line-height: 1.6;
-        }
-        header {
-            text-align: center;
-            padding: 80px 20px;
-            background: linear-gradient(135deg, #1e293b, #0f172a);
-        }
-        h1 {
-            font-size: 40px;
-            margin-bottom: 10px;
-        }
-        h2 {
-            color: #38bdf8;
-            margin-top: 50px;
-        }
-        .container {
-            width: 90%;
-            max-width: 1000px;
-            margin: auto;
-            padding: 40px 0;
-        }
-        .skills span {
-            display: inline-block;
-            background: #1e293b;
-            padding: 8px 14px;
-            margin: 6px;
-            border-radius: 20px;
-            font-size: 14px;
-        }
-        .card {
-            background: #1e293b;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 10px;
-        }
-        footer {
-            text-align: center;
-            padding: 30px;
-            background: #020617;
-            font-size: 14px;
-        }
-        a {
-            color: #38bdf8;
-            text-decoration: none;
-        }
-        .btn {
-            display: inline-block;
-            padding: 10px 20px;
-            margin-top: 20px;
-            background: #38bdf8;
-            color: #0f172a;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santosh Kumar Yadav | Software Architect</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #f1f5f9;
+}
+
+section {
+    padding: 100px 10%;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+p {
+    color: #cbd5e1;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    background: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.navbar a {
+    color: #f1f5f9;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 28px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+.about, .skills, .experience, .projects {
+    background: #111827;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.skill-tags span {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #0f172a;
+    margin: 6px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media(max-width:768px) {
+    section {
+        padding: 80px 5%;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-<header>
-    <h1>Santosh Kumar Yadav</h1>
+<div class="navbar">
+    <div><strong>Santosh</strong></div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+<section class="hero">
+    <h1>Hi, I'm <span>Santosh Kumar Yadav</span></h1>
     <p>Software Architect | Adobe Commerce Expert | AI-Driven eCommerce Specialist</p>
-    <p>Noida, India | santoshmeets@gmail.com</p>
-    <a href="https://in.linkedin.com/in/santosh-kr-yadav" target="_blank">LinkedIn Profile</a>
-</header>
+    <a href="#contact" class="btn">Let's Connect</a>
+</section>
 
-<div class="container">
-
+<section id="about" class="about fade-in">
     <h2>About Me</h2>
     <p>
-        Software Architect with 12+ years of experience in Adobe Commerce (Magento), 
-        WordPress, and enterprise-scale eCommerce solutions. Expertise in System Architecture, 
-        DevOps, Cloud Platforms (AWS, Azure), and AI/ML integration for intelligent commerce platforms.
+        Software Architect with 12+ years of experience in Adobe Commerce (Magento),
+        WordPress, and enterprise-scale eCommerce solutions. Specialized in Cloud (AWS/Azure),
+        DevOps automation, and AI-powered commerce platforms.
     </p>
+</section>
 
+<section id="skills" class="skills fade-in">
     <h2>Core Skills</h2>
-    <div class="skills">
+    <div class="skill-tags">
         <span>Magento 2</span>
         <span>Adobe Commerce</span>
         <span>PHP</span>
@@ -101,54 +195,75 @@
         <span>Redis</span>
         <span>AI / ML</span>
     </div>
+</section>
 
+<section id="experience" class="experience fade-in">
     <h2>Professional Experience</h2>
 
     <div class="card">
         <h3>Senior Magento Developer</h3>
         <p><strong>Futuresoft India Pvt. Ltd. (2022 - Present)</strong></p>
-        <p>Architected high-performance Adobe Commerce solutions, led presales discussions,
-        managed deployments, sprint planning, and technical recruitment.</p>
     </div>
 
     <div class="card">
         <h3>Jr. Software Architect</h3>
         <p><strong>SynapseIndia (2016 - 2022)</strong></p>
-        <p>Enhanced Magento architectures for scalability and performance,
-        led module development and enterprise integrations.</p>
     </div>
 
     <div class="card">
         <h3>Senior Software Engineer</h3>
         <p><strong>Brainvire Ltd. (2013 - 2016)</strong></p>
-        <p>Developed large-scale Magento marketplace systems and omnichannel integrations.</p>
     </div>
 
-    <h2>Project Highlights</h2>
+</section>
+
+<section id="projects" class="projects fade-in">
+    <h2>Projects</h2>
 
     <div class="card">
         <h3>AI Recommendation Engine</h3>
-        <p>Built ML-based recommendation engine using store datasets and predictive models.</p>
+        <p>Machine learning-based intelligent product recommendation system.</p>
     </div>
 
     <div class="card">
         <h3>Headless Commerce Store</h3>
-        <p>Developed custom GraphQL APIs powering headless Adobe Commerce experience.</p>
+        <p>Custom GraphQL powered headless Adobe Commerce platform.</p>
     </div>
 
     <div class="card">
         <h3>B2B Marketplace Platform</h3>
-        <p>Built marketplace connecting distributors with retailers with scalable backend architecture.</p>
+        <p>Scalable marketplace connecting distributors and retailers.</p>
     </div>
 
-    <h2>Education</h2>
-    <p>B.Tech in Computer Science & Engineering – KIT, Kanpur (2011)</p>
+</section>
 
-</div>
+<section id="contact" class="fade-in">
+    <h2>Contact</h2>
+    <p>Email: santoshmeets@gmail.com</p>
+    <p>Location: Noida, India</p>
+    <p>LinkedIn: https://in.linkedin.com/in/santosh-kr-yadav</p>
+</section>
 
 <footer>
     © 2026 Santosh Kumar Yadav | Software Architect Portfolio
 </footer>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = { threshold: 0.3 };
+
+const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+    });
+}, appearOptions);
+
+faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+});
+</script>
 
 </body>
 </html>
